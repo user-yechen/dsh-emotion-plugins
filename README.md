@@ -1,6 +1,11 @@
-# emotion-sim — 情感模拟 v0.11.1
+# emotion-sim — 情感模拟 v0.11.2
 
 给 DSH 装一套**可计算的情感状态**：事件 → 评价 → 状态 → 表现/动作。不是让模型表演情绪，而是让状态在越阈时改变行为。
+
+## 0.11.2 更新
+
+- 仓库改为独立仓库 `dsh-emotion-plugins`；`package.json` 的 repository/homepage/bugs 指向新仓库。
+- 代码与 0.11.1 相同。
 
 ## 0.11.1 更新
 
