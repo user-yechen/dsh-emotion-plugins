@@ -43,12 +43,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/user-yechen/dsh-plugins.git",
-    "directory": "packages/emotion-sim"
+    "url": "git+https://github.com/user-yechen/dsh-emotion-plugins.git"
   },
-  "homepage": "https://github.com/user-yechen/dsh-plugins/tree/main/packages/emotion-sim",
+  "homepage": "https://github.com/user-yechen/dsh-emotion-plugins",
   "bugs": {
-    "url": "https://github.com/user-yechen/dsh-plugins/issues"
+    "url": "https://github.com/user-yechen/dsh-emotion-plugins/issues"
   },
   "keywords": [
     "dsh",
